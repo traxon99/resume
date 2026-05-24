@@ -1,0 +1,237 @@
+%-------------------------------------------------------------------------------
+% Jackson C. Yanek - Resume
+% Single-column, ATS-friendly layout
+% Compile with: pdflatex JacksonYanekResume.tex
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+ 
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{newpxtext,newpxmath}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+ 
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+ 
+\urlstyle{same}
+ 
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+ 
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+ 
+% PDF metadata for ATS
+\pdfgentounicode=1
+ 
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+ 
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+ 
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+ 
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+ 
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.25in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+ 
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\begin{document}
+
+%----------HEADING----------
+\begin{flushleft}
+
+    {\Huge \scshape Jackson C. Yanek} \\ \vspace{3pt}
+    \small Lawrence, KS 66047 $|$  785-764-2020 $|$ 
+    \href{mailto:yanekjackson@gmail.com}{\underline{yanekjackson@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/jcyanek}{\underline{linkedin.com/in/jcyanek}} $|$ 
+    \href{https://jacksonyanek.com}{\underline{jacksonyanek.com}}
+\end{flushleft}
+ 
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Kansas}{Lawrence, KS}
+      {B.S. Computer Science \textemdash{} GPA: 3.39}{Fall 2022 -- May 2026}
+  \resumeSubHeadingListEnd
+ 
+%-----------SKILLS-----------
+\section{Skills \& Certifications}
+\begin{tabular}{@{}p{1.4in}p{5.0in}@{}}
+	\textbf{Languages:}          & C, C++, Python, Rust, JavaScript, HTML + CSS \\
+	\textbf{Embedded Platforms:} & ESP32, Raspberry Pi, Nvidia Jetson Orin Nano, Linux, Robot Operating System (ROS, ROS2), FreeRTOS \\
+	\textbf{Tools:}              & Git/GitHub, Docker, TensorFlow Lite, Yocto \\
+	\textbf{Certifications:}     & Ultimate Rust Crash Course (Udemy) \\
+\end{tabular}
+ 
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+ 
+    \resumeSubheading
+      {Undergraduate Research Assistant}{May 2024 -- May 2026}
+      {University of Kansas}{Lawrence, KS}
+      \resumeItemListStart
+        \resumeItem{
+        
+        Developed and deployed \textbf{C++ and Python ROS2 control algorithms} on a Linux-based Nvidia Jetson Orin Nano platform.}
+        
+        \resumeItem{
+        
+        \textbf{Optimized model for real-time performance,} seeing an average performance \textbf{gain of 23\% with 0 extra latency.}}
+        
+        \resumeItem{
+        
+        Competed and \textbf{finished 3rd place internationally} in the first simulated race competition at Intelligent
+        Robots \& Systems (IROS) 2024 and 4th place internationally at the International Conference on Robotics and Automation (ICRA) 2026
+        
+        }
+        
+        \resumeItem{Worked with graduate students on cutting-edge research involving autonomous vehicles and machine learning.}
+        
+        \resumeItem{
+        
+        Hosted hands-on lectures covering \textbf{machine learning (ML), embedded Linux, and GitHub,} resulting in 70+ high school students deploying a self-driving ML model to a Raspberry Pi.
+        
+        }
+      \resumeItemListEnd
+ 
+    \resumeSubheading
+      {Computer Technician}{May 2023 -- Present}
+      {City of Lawrence}{Lawrence, KS}
+      \resumeItemListStart
+        \resumeItem{
+        
+        Provided technical support for software, operating systems, and hardware across municipal departments, closing 100+ help desk tickets.
+        
+        }
+        \resumeItem{
+        
+        \textbf{Developed an internal Chrome extension using JavaScript} that allows for quickly searching asset tags from an IT ticket -- \textbf{reducing search time by 54\%.}
+        
+        }
+        \resumeItem{
+        
+        Automated report generation on software licensing; \textbf{reduced manual processing time by 70\%.}
+        
+        }
+
+        \resumeItem{
+        
+        Installed 150+ technology upgrades for an 800+ employee base across all departments.
+        
+        }
+      \resumeItemListEnd
+ 
+  \resumeSubHeadingListEnd
+ 
+%-----------PROJECTS-----------
+\section{Projects and Relevant Coursework}
+
+
+    \resumeSubHeadingListStart
+    
+      \resumeProjectHeading
+        {\textbf{TinyLidarNet++} $|$ \emph{ROS 2, Python, Docker} $|$ \href{https://github.com/traxon99/tln_variants}{\underline{github.com/traxon99/tln\_variants}}}{}
+        \resumeItemListStart
+          \resumeItem{
+              
+              Implemented modified Convolutional Neural Networks (CNNs) for autonomous racecars, with deployment at physical and digital RoboRacer competitions.
+              
+          }
+          \resumeItem{
+              
+              Created TLN Variants, a ROS2 package for autonomous racing model training, experimentation, analysis, and deployment.}
+              
+          \resumeItem{
+          
+              \textbf{Used to represent KU at the F1TENTH Sim Racing League @ IROS 2024 (3rd Place) and ICRA 2026 (4th Place).}
+          }
+        \resumeItemListEnd
+        
+      \resumeProjectHeading
+        {\textbf{Voice Controlled Car} $|$ \emph{C++, TensorFlow Lite Micro, ESP32} $|$ \href{https://github.com/ColeStrickler/EmbeddedMLFinal}{\underline{github.com/ColeStrickler/EmbeddedMLFinal}}}{}
+        \resumeItemListStart
+          \resumeItem{Developed an embedded machine learning system for real-time voice control of an RC vehicle.}
+          \resumeItem{
+            Deployed and tested software on resource-constrained microcontrollers.}
+          
+          \resumeItem{
+            \textbf{Achieved 95\% accuracy within 50 KB of RAM.}
+            }
+        \resumeItemListEnd
+ 
+
+ 
+    \resumeSubHeadingListEnd
+ 
+    \vspace{2pt}
+    \textbf{Relevant Coursework:} Embedded Systems (EECS 388), Embedded Machine Learning (EECS 690), Intro to Cyberphysical Systems (EECS 700), Embedded and Real Time Computer Systems (EECS 753)
+ 
+%-----------LEADERSHIP-----------
+\section{Leadership and Involvement}
+  \resumeSubHeadingListStart
+ 
+    \resumeSubheading
+      {Vice President}{August 2024 -- May 2026}
+      {KU F1Tenth Club \textemdash{} KU Engineering Club}{Lawrence, KS}
+      \resumeItemListStart
+        \resumeItem{Revived and revamped the KU F1Tenth club, \textbf{growing membership to 10+ members by providing race opportunities and educational experiences.}
+        }
+      \resumeItemListEnd
+ 
+    \resumeSubheading
+      {Active Member}{January 2024 -- May 2026}
+      {Zeta Theta Tau \textemdash{} Professional Engineering Fraternity}{Lawrence, KS}
+ 
+  \resumeSubHeadingListEnd
+ 
+%-----------AWARDS-----------
+\section{Awards and Honors}
+  \resumeItemListStart
+    \resumeItem{4th Place, ICRA 2026 RoboRacer 5th International Simulated Autonomous Race}
+    \resumeItem{3rd Place, IROS 2024 RoboRacer 1st International Simulated Autonomous Race}
+  \resumeItemListEnd
+
+\end{document}
