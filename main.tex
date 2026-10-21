@@ -1,7 +1,7 @@
 %-------------------------------------------------------------------------------
 % Jackson C. Yanek - Resume
 % Single-column, ATS-friendly layout
-% Compile with: pdflatex JacksonYanekResume.tex
+% Compile with: pdflatex main.tex
 %-------------------------------------------------------------------------------
 \documentclass[letterpaper,10pt]{article}
  
@@ -82,7 +82,7 @@
 \begin{flushleft}
 
     {\Huge \scshape Jackson C. Yanek} \\ \vspace{3pt}
-    \small Lawrence, KS 66047 $|$  785-764-2020 $|$ 
+    \small Scottsdale, AZ $|$  785-764-2020 $|$ 
     \href{mailto:yanekjackson@gmail.com}{\underline{yanekjackson@gmail.com}} $|$ 
     \href{https://linkedin.com/in/jcyanek}{\underline{linkedin.com/in/jcyanek}} $|$ 
     \href{https://jacksonyanek.com}{\underline{jacksonyanek.com}}
@@ -100,6 +100,7 @@
 \section{Skills \& Certifications}
 \begin{tabular}{@{}p{1.4in}p{5.0in}@{}}
 	\textbf{Languages:}          & C, C++, Python, Rust, JavaScript, HTML + CSS \\
+	\textbf{Web \& Backend:}     & Django, REST APIs, Celery, OAuth 2.0, Microsoft Entra ID, MCP servers \\
 	\textbf{Embedded Platforms:} & ESP32, Raspberry Pi, Nvidia Jetson Orin Nano, Linux, Robot Operating System (ROS, ROS2), FreeRTOS \\
 	\textbf{Tools:}              & Git/GitHub, Docker, TensorFlow Lite, Yocto \\
 	\textbf{Certifications:}     & Ultimate Rust Crash Course (Udemy) \\
@@ -108,6 +109,17 @@
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Junior Engineer}{Aug 2026 -- Present}
+      {Vixxo \textemdash{} Software Engineering Intern, Jun -- Aug 2026}{Scottsdale, AZ}
+      \resumeItemListStart
+        \resumeItem{\textbf{Led Scan Tags end to end} (QR/NFC tags that open a prefilled service request) from pilot route to production across web, \textbf{native iOS}, the customer admin portal, and staff tools using \textbf{Python, Django, and Celery}.}
+        \resumeItem{Built tokenized scan routing with re-pointable tags, scan analytics by medium and work-order conversion, and \textbf{asynchronous PDF generation for 1,000-label batches} after synchronous downloads timed out.}
+        \resumeItem{Designed owner-authorized billing for anonymous requests: no-login tokenized approve/cancel pages with rate limiting and an audit trail, with dispatch blocked until the owner authorizes.}
+        \resumeItem{\textbf{Standardized OAuth 2.0 across five internal MCP servers} (resource indicators, sliding refresh-token rotation, registered clients) and resolved a Microsoft Entra sign-in outage affecting Power BI and BusinessObjects connectors.}
+        \resumeItem{Fixed inconsistent project counts across app replicas by pulling under-hydrated instances out of rotation and propagating a shared cache generation; added total-reconciliation holds to AI invoice intake.}
+      \resumeItemListEnd
  
     \resumeSubheading
       {Undergraduate Research Assistant}{May 2024 -- May 2026}
@@ -121,14 +133,7 @@
         
         \textbf{Optimized model for real-time performance,} seeing an average performance \textbf{gain of 23\% with 0 extra latency.}}
         
-        \resumeItem{
-        
-        Competed and \textbf{finished 3rd place internationally} in the first simulated race competition at Intelligent
-        Robots \& Systems (IROS) 2024 and 4th place internationally at the International Conference on Robotics and Automation (ICRA) 2026
-        
-        }
-        
-        \resumeItem{Worked with graduate students on cutting-edge research involving autonomous vehicles and machine learning.}
+        \resumeItem{Placed \textbf{3rd internationally at IROS 2024} and 4th at ICRA 2026 in the RoboRacer International Simulated Autonomous Race.}
         
         \resumeItem{
         
@@ -138,14 +143,9 @@
       \resumeItemListEnd
  
     \resumeSubheading
-      {Computer Technician}{May 2023 -- Present}
+      {Computer Technician}{May 2023 -- May 2026}
       {City of Lawrence}{Lawrence, KS}
       \resumeItemListStart
-        \resumeItem{
-        
-        Provided technical support for software, operating systems, and hardware across municipal departments, closing 100+ help desk tickets.
-        
-        }
         \resumeItem{
         
         \textbf{Developed an internal Chrome extension using JavaScript} that allows for quickly searching asset tags from an IT ticket -- \textbf{reducing search time by 54\%.}
@@ -156,18 +156,12 @@
         Automated report generation on software licensing; \textbf{reduced manual processing time by 70\%.}
         
         }
-
-        \resumeItem{
-        
-        Installed 150+ technology upgrades for an 800+ employee base across all departments.
-        
-        }
       \resumeItemListEnd
  
   \resumeSubHeadingListEnd
  
 %-----------PROJECTS-----------
-\section{Projects and Relevant Coursework}
+\section{Projects}
 
 
     \resumeSubHeadingListStart
@@ -184,30 +178,19 @@
               
               Created TLN Variants, a ROS2 package for autonomous racing model training, experimentation, analysis, and deployment.}
               
-          \resumeItem{
-          
-              \textbf{Used to represent KU at the F1TENTH Sim Racing League @ IROS 2024 (3rd Place) and ICRA 2026 (4th Place).}
-          }
         \resumeItemListEnd
         
       \resumeProjectHeading
         {\textbf{Voice Controlled Car} $|$ \emph{C++, TensorFlow Lite Micro, ESP32} $|$ \href{https://github.com/ColeStrickler/EmbeddedMLFinal}{\underline{github.com/ColeStrickler/EmbeddedMLFinal}}}{}
         \resumeItemListStart
           \resumeItem{Developed an embedded machine learning system for real-time voice control of an RC vehicle.}
-          \resumeItem{
-            Deployed and tested software on resource-constrained microcontrollers.}
-          
-          \resumeItem{
-            \textbf{Achieved 95\% accuracy within 50 KB of RAM.}
-            }
+          \resumeItem{Deployed on a resource-constrained microcontroller, \textbf{achieving 95\% accuracy within 50 KB of RAM.}}
         \resumeItemListEnd
  
 
  
     \resumeSubHeadingListEnd
  
-    \vspace{2pt}
-    \textbf{Relevant Coursework:} Embedded Systems (EECS 388), Embedded Machine Learning (EECS 690), Intro to Cyberphysical Systems (EECS 700), Embedded and Real Time Computer Systems (EECS 753)
  
 %-----------LEADERSHIP-----------
 \section{Leadership and Involvement}
@@ -227,11 +210,4 @@
  
   \resumeSubHeadingListEnd
  
-%-----------AWARDS-----------
-\section{Awards and Honors}
-  \resumeItemListStart
-    \resumeItem{4th Place, ICRA 2026 RoboRacer 5th International Simulated Autonomous Race}
-    \resumeItem{3rd Place, IROS 2024 RoboRacer 1st International Simulated Autonomous Race}
-  \resumeItemListEnd
-
 \end{document}
